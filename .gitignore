@@ -1,0 +1,9 @@
+# wechatauto / python
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/
+work/
+.wechatauto/
+*.log
